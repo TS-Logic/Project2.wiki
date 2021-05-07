@@ -8,9 +8,16 @@
 #include <unistd.h>
 ```
 
-### struct stat 구조체의 st_size 프로퍼티
+### st_size 프로퍼티
 ---
 파일의 사이즈를 비교하기 위해서는 st_size 프로퍼티를 사용하면 된다.
 ```c
 off_t st_size; /* total size, in bytes */
+```
+
+### st_blocks 프로퍼티
+---
+파일의 블럭 크기를 비교하기 위해서는 st_blocks 프로퍼티를 사용하면 된다.
+```c
+blkcnt_t st_blocks; /* number of 512B blocks allocated */
 ```
